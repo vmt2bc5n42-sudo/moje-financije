@@ -1,7 +1,7 @@
 /* Izvanmrežni rad. PRECACHE i BUILD upisuje vite.config.ts pri izgradnji.
    Service worker upravlja samo datotekama aplikacije – bazu s podacima ne dira. */
-const BUILD = '2026-12-24-a3a8251-my1olz51';
-const PRECACHE = ["./apple-touch-icon.png","./assets/index-CDRi3cr6.js","./assets/index-CFkwctf8.css","./assets/pdf.min-f0M29wRB.js","./assets/pdf.worker.min-B5Yc7dP4.mjs","./assets/pdf.worker.min-KjUCs6t_.js","./assets/xlsx.worker-DT_p9ONy.js","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./manifest.webmanifest"];
+const BUILD = '2026-12-24-ab55430-my206ob0';
+const PRECACHE = ["./apple-touch-icon.png","./assets/index-CFkwctf8.css","./assets/index-DoD-779E.js","./assets/pdf.min-f0M29wRB.js","./assets/pdf.worker.min-B5Yc7dP4.mjs","./assets/pdf.worker.min-KjUCs6t_.js","./assets/xlsx.worker-cuUkFFvD.js","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./manifest.webmanifest"];
 // Vlastiti prefiks po adresi instalacije: ne briše predmemoriju druge instalacije na istoj domeni.
 const PREFIX = `lovro-finance:${self.registration.scope}:`;
 const CACHE = PREFIX + BUILD;
